@@ -1,0 +1,198 @@
+<!-- teoria.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teoría - EthicTech</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Fredoka', sans-serif;
+        }
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            opacity: 0.4;
+            z-index: 0;
+        }
+        .pink {
+            width: 350px;
+            height: 350px;
+            background: #ff4ecd;
+            top: -100px;
+            left: -100px;
+        }
+        .yellow {
+            width: 400px;
+            height: 400px;
+            background: #ffe600;
+            bottom: -120px;
+            right: -120px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between items-center p-6 md:p-12 overflow-x-hidden relative bg-gradient-to-br from-[#6b9fb5] to-[#4a6fa5]">
+
+    <!-- DECORATIVE BACKGROUND CIRCLES -->
+    <div class="bg-circle pink"></div>
+    <div class="bg-circle yellow"></div>
+
+    <div class="w-full max-w-4xl relative z-10 flex-grow flex flex-col justify-center">
+        <!-- HEADER -->
+        <header class="text-center mb-8">
+            <h1 class="text-white text-5xl md:text-6xl font-bold drop-shadow-md">
+                EthicTech
+            </h1>
+            <p class="text-white/80 mt-2 text-lg">
+                📚 Guía Teórica y Ética Tecnológica
+            </p>
+        </header>
+
+        <!-- MAIN CARD -->
+        <div class="bg-white/10 backdrop-blur-md rounded-[30px] p-8 md:p-12 shadow-2xl text-white mb-8 border border-white/20">
+            
+            <!-- 1. INTRODUCCIÓN -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-yellow-300 border-b-2 border-yellow-300/30 pb-2">
+                    1. Introducción a la Ética
+                </h2>
+                <p class="text-white/90 leading-relaxed text-lg mb-4">
+                    La ética es la rama de la filosofía que estudia la conducta humana, lo correcto y lo incorrecto, lo bueno y lo malo. En el ámbito tecnológico, no se trata solo de qué <em>podemos</em> construir, sino de qué <em>debemos</em> construir.
+                </p>
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 italic">
+                    "La tecnología no es neutral; las decisiones que tomamos como desarrolladores impactan la vida de millones de personas."
+                </div>
+            </section>
+
+            <!-- 2. PRINCIPIOS ÉTICOS -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-pink-300 border-b-2 border-pink-300/30 pb-2">
+                    2. Principios Éticos
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h3 class="text-xl font-bold mb-2 text-pink-200">Autonomía</h3>
+                        <p class="text-sm text-white/80">Respetar la capacidad de las personas para tomar sus propias decisiones y controlar sus propios datos.</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h3 class="text-xl font-bold mb-2 text-pink-200">Beneficencia</h3>
+                        <p class="text-sm text-white/80">Actuar siempre buscando el máximo beneficio para el usuario y la sociedad en general.</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h3 class="text-xl font-bold mb-2 text-pink-200">No Maleficencia</h3>
+                        <p class="text-sm text-white/80">Asegurarse de que el software no cause daño intencional, ni directo ni indirecto.</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h3 class="text-xl font-bold mb-2 text-pink-200">Justicia</h3>
+                        <p class="text-sm text-white/80">Garantizar la equidad en el acceso a la tecnología y evitar cualquier tipo de discriminación algorítmica.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. VALORES PROFESIONALES -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-emerald-300 border-b-2 border-emerald-300/30 pb-2">
+                    3. Valores Profesionales
+                </h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✔</span>
+                        <div>
+                            <strong class="text-white">Integridad:</strong> Ser honesto y coherente entre lo que se dice y lo que se hace en cada línea de código.
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✔</span>
+                        <div>
+                            <strong class="text-white">Responsabilidad:</strong> Hacerse cargo de los fallos y consecuencias de los sistemas que diseñamos.
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✔</span>
+                        <div>
+                            <strong class="text-white">Transparencia:</strong> Ser claros sobre cómo se recopilan y utilizan los datos de los usuarios.
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 4. ESTÁNDARES Y NORMATIVA -->
+            <section class="mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-orange-300 border-b-2 border-orange-300/30 pb-2">
+                    4. Estándares y Normativa
+                </h2>
+                <div class="space-y-6">
+                    <div class="bg-blue-900/30 p-6 rounded-2xl border border-blue-400/20">
+                        <h3 class="text-xl font-bold mb-2 flex items-center gap-2">
+                            <img src="https://www.ieee.org/content/dam/ieee-org/ieee/web/org/globals/ieee_logo.png" alt="IEEE" class="h-6 filter brightness-0 invert opacity-80">
+                            IEEE (Institute of Electrical and Electronics Engineers)
+                        </h3>
+                        <p class="text-sm text-white/80 italic">"Fomentar la innovación tecnológica y la excelencia para el beneficio de la humanidad."</p>
+                    </div>
+                    <div class="bg-slate-900/30 p-6 rounded-2xl border border-slate-400/20">
+                        <h3 class="text-xl font-bold mb-2 flex items-center gap-2">
+                            <span class="bg-white text-black px-2 py-0.5 rounded text-xs font-black">ACM</span>
+                            ACM (Association for Computing Machinery)
+                        </h3>
+                        <p class="text-sm text-white/80">Establece que los profesionales deben contribuir a la sociedad y al bienestar humano, evitando el daño a otros.</p>
+                    </div>
+                    <div class="bg-yellow-900/20 p-6 rounded-2xl border border-yellow-400/20">
+                        <h3 class="text-xl font-bold mb-2">🇨🇴 Normativa Colombiana</h3>
+                        <ul class="text-sm text-white/80 list-disc ml-5 space-y-2">
+                            <li><strong>Ley 1273 de 2009:</strong> Define y penaliza los delitos informáticos y la protección de la información.</li>
+                            <li><strong>Ley 1581 de 2012:</strong> Dicta las disposiciones generales para la protección de datos personales (Habeas Data).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. EJEMPLOS REALES -->
+            <section>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-purple-300 border-b-2 border-purple-300/30 pb-2">
+                    5. Ejemplos Reales
+                </h2>
+                <div class="space-y-4">
+                    <div class="bg-white/5 p-5 rounded-2xl border-l-4 border-purple-400">
+                        <h4 class="font-bold text-lg mb-1">Sesgo en IA (Amazon Recruitment)</h4>
+                        <p class="text-sm text-white/70">Un algoritmo de contratación penalizaba currículums que contenían la palabra "mujer", demostrando cómo los datos históricos pueden perpetuar la discriminación.</p>
+                    </div>
+                    <div class="bg-white/5 p-5 rounded-2xl border-l-4 border-purple-400">
+                        <h4 class="font-bold text-lg mb-1">Privacidad (Cambridge Analytica)</h4>
+                        <p class="text-sm text-white/70">Uso indebido de datos personales de millones de usuarios de Facebook sin su consentimiento para fines de propaganda política.</p>
+                    </div>
+                    <div class="bg-white/5 p-5 rounded-2xl border-l-4 border-purple-400">
+                        <h4 class="font-bold text-lg mb-1">Emisiones (Volkswagen "Dieselgate")</h4>
+                        <p class="text-sm text-white/70">Software diseñado específicamente para engañar en las pruebas de emisiones contaminantes, priorizando el beneficio sobre la salud pública.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="text-center">
+            <a href="../index.html" class="inline-block bg-white hover:bg-yellow-300 hover:scale-105 transition duration-300 text-[#4a6fa5] px-10 py-4 rounded-2xl text-lg font-bold shadow-lg">
+                ⬅️ Volver al Inicio
+            </a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="mt-8 text-white/60 text-sm text-center relative z-10">
+        EthicTech — Creado para promover la toma de decisiones responsables en tecnología.
+    </footer>
+
+</body>
+</html>

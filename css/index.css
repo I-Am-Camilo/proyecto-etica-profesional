@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height: 100vh;
+
+    background: linear-gradient(135deg, #6b9fb5, #4a6fa5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+/* Efectos de fondo */
+
+body::before,
+body::after{
+    content: "";
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(70px);
+
+    opacity: 0.5;
+}
+
+body::before{
+    width: 350px;
+    height: 350px;
+
+    background: #ff4ecd;
+
+    top: -100px;
+    left: -100px;
+}
+
+body::after{
+    width: 400px;
+    height: 400px;
+
+    background: #ffe600;
+
+    bottom: -120px;
+    right: -120px;
+}
+
+.container{
+    width: 90%;
+    max-width: 1000px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.card{
+    background: rgba(255,255,255,0.15);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 30px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Logo */
+
+.logo{
+    width: 130px;
+
+    margin-bottom: 20px;
+}
+
+/* Título */
+
+h1{
+    font-family: 'Fredoka', sans-serif;
+
+    font-size: 78px;
+
+    color: white;
+
+    letter-spacing: 2px;
+
+    text-shadow:
+        3px 3px 0px #ff4ecd,
+        6px 6px 15px rgba(0,0,0,0.25);
+
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+
+h2{
+    font-size: 30px;
+
+    font-weight: 600;
+
+    color: #fff7b1;
+
+    margin-bottom: 25px;
+}
+
+/* Descripción */
+
+.description{
+    font-size: 21px;
+
+    font-weight: 300;
+
+    line-height: 1.8;
+
+    color: white;
+
+    margin-bottom: 40px;
+}
+
+/* Botones */
+
+.buttons{
+    display: flex;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 45px;
+}
+
+.btn{
+    font-family: 'Fredoka', sans-serif;
+
+    font-size: 20px;
+
+    letter-spacing: 1px;
+
+    padding: 16px 35px;
+
+    border: none;
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.teoria{
+    background: #ffb703;
+
+    color: white;
+}
+
+.jugar{
+    background: #06d6a0;
+
+    color: white;
+}
+
+.btn:hover{
+    transform: translateY(-5px) scale(1.05);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Tarjetas inferiores */
+
+.info{
+    display: flex;
+
+    gap: 20px;
+}
+
+.box{
+    flex: 1;
+
+    background: rgba(255,255,255,0.2);
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+.box:hover{
+    transform: scale(1.05);
+}
+
+.box h3{
+    font-family: 'Fredoka', sans-serif;
+
+    font-size: 24px;
+
+    margin-bottom: 12px;
+}
+
+.box p{
+    font-size: 16px;
+
+    font-weight: 300;
+
+    line-height: 1.5;
+}
